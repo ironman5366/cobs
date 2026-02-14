@@ -1,0 +1,108 @@
+/* COBS Plugin Styles */
+
+.cobs-header {
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.cobs-header h4 {
+  margin: 0;
+}
+
+.cobs-empty {
+  padding: 16px;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.cobs-section {
+  padding: 4px 0;
+}
+
+.cobs-section-header {
+  padding: 6px 12px;
+  margin: 0;
+  font-size: 0.85em;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.cobs-task-card {
+  margin: 4px 12px;
+  padding: 8px 12px;
+  border-left: 3px solid var(--text-muted);
+  border-radius: 4px;
+  background: var(--background-secondary);
+}
+
+.cobs-task-title {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.cobs-task-link {
+  cursor: pointer;
+  color: var(--text-accent);
+}
+
+.cobs-task-link:hover {
+  text-decoration: underline;
+}
+
+.cobs-task-detail {
+  font-size: 0.85em;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+}
+
+.cobs-input-alert {
+  margin: 6px 0;
+  padding: 6px 8px;
+  border-radius: 4px;
+  background: var(--background-modifier-error);
+  color: var(--text-error);
+  font-size: 0.9em;
+}
+
+.cobs-task-actions {
+  display: flex;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.cobs-btn {
+  padding: 4px 10px;
+  font-size: 0.8em;
+  border-radius: 4px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-primary);
+  color: var(--text-normal);
+  cursor: pointer;
+}
+
+.cobs-btn:hover {
+  background: var(--background-modifier-hover);
+}
+
+.cobs-btn-primary {
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+  border-color: var(--interactive-accent);
+}
+
+.cobs-btn-primary:hover {
+  background: var(--interactive-accent-hover);
+}
+
+.cobs-launch-cmd {
+  background: var(--background-secondary);
+  padding: 8px 12px;
+  border-radius: 4px;
+  overflow-x: auto;
+  margin: 8px 0;
+}
+
+.cobs-launch-cmd code {
+  font-size: 0.85em;
+}

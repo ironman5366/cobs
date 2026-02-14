@@ -1,0 +1,1 @@
+"""COBS - Claude Obsidian Bridge."""

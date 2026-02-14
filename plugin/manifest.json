@@ -1,0 +1,9 @@
+{
+  "id": "cobs",
+  "name": "COBS - Claude Obsidian Bridge",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Monitor and launch Claude Code agents from Obsidian. Track task status, provide input, and fork new experiments.",
+  "author": "Will Beddow",
+  "isDesktopOnly": true
+}
